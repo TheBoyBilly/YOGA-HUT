@@ -1,16 +1,55 @@
-# React + Vite
+# 🧘‍♀️ YOGA HUT
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, world-class fitness brand website template designed with an Apple-like minimalist aesthetic. Built for modern wellness practitioners, this project emphasizes calm, luxury, and high conversion through generous white space, smooth micro-interactions, and flawless typography.
 
-Currently, two official plugins are available:
+![Yoga Hut Interface](https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2620&auto=format&fit=crop) *(Background hero illustration)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌟 Key Features
+- **Premium Aesthetics:** Curated color palette (`#E7F0FA`, `#7BA4D0`, `#2E5E99`, `#0D2440`) and Inter typography for a modern, luxurious feel.
+- **Fluid & Immersive Animations:** Scroll-reveals, staggered text, and micro-interactions powered by Framer Motion.
+- **Buttery Smooth Scrolling:** Integrated `@studio-freight/lenis` for an inertia-based smooth scrolling experience.
+- **Mobile-First Responsive:** Flawless adaptation across mobile, tablet, laptop, and ultra-wide screens.
+- **Modern Performance:** Optimized bundle sizes, accessible components, and visually high-impact static sections.
 
-## React Compiler
+## 🛠️ Tech Stack
+- **Framework:** React 19 (via Vite 8)
+- **Styling:** Tailwind CSS v4
+- **Animation Engine:** Framer Motion
+- **Scroll Engine:** Lenis
+- **Icons:** Lucide React
+- **Utilities:** clsx, tailwind-merge
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+To run this project locally, follow these steps:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+```bash
+git clone https://github.com/TheBoyBilly/YOGA-HUT.git
+cd YOGA-HUT
+```
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Start the development server
+```bash
+npm run dev
+```
+
+### 4. Build for Production
+```bash
+npm run build
+```
+
+## 📂 Project Structure
+- `src/components/`: Reusable UI elements (Navbar, Footer, Button, Animated Wrappers).
+- `src/sections/`: Major storytelling blocks (Hero, About, Services, Immersive Parallax, Testimonials, CTA).
+- `src/utils/`: Utility functions (e.g., classname merging).
+- `src/index.css`: Global styles and Tailwind imports.
+- `src/App.jsx`: Main application assembly point.
+
+## 📄 License
+This project is open-source and available under the MIT License.
